@@ -1,0 +1,12 @@
+node_modules
+__pycache__
+*.pyc
+.venv
+venv
+.env
+*.db
+backend/data
+backend/static
+frontend/dist
+frontend/node_modules
+.git
